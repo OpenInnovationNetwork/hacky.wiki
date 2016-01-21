@@ -4,28 +4,32 @@ Folder we're working on:
 "The working headlines"
 https://drive.google.com/drive/folders/0B7DHSH6TgtH-NE4xWjllQWZaMHM
 
-1. open first form (step 1 Responses form)
+# Current approach
 
-2. fill out the form with headlines
+1. Open first form: ("Step 1: Project Registration")[Step 1: Project Registration]
 
-3. tools > script > run functions
+2. Fill out the form with headlines
+
+3. Access the toolbar: Tools > script > run functions
 
 https://docs.google.com/spreadsheets/d/1IQzyZ_XRdjKexkUPbsiSEk_1nqa8zoaV3TePTJ7kosI/edit#gid=473645995
 
-function makeForm() will create another form called Rate Headlines, probably not in the same folder you are (check "Recent")
+The function **makeForm()** will create another form called ("Step 2: Rate Headlines")[https://drive.google.com/open?id=15wnCMCaDUys333TS5TUd487KsAeNT4a_FtIBzsIf6n0], probably not in the same folder you are (check "Recent" in Google Drive's left sidebar).
 
-4. rate the headlines through the form
+4. Rate the headlines through (the form)[https://drive.google.com/open?id=15wnCMCaDUys333TS5TUd487KsAeNT4a_FtIBzsIf6n0]
 
-NEXT STEPS:
-5. make a script to sort by ratings
-row number 5 sums the votes for each column
 
-sort from that
+# Next steps
 
-some scripts to look at:
+5. Make a script to sort by ratings
+
+* Row number 5 sums the votes for each column
+* Sort it
+
+Some scripts to look at:
 https://script.google.com/macros/d/MpFsv_vuFo7FDi-yjEMw-EBuQO3AwZqnL/edit?uiv=2&mid=ACjPJvEKOQxB5CBMBueoQwH-wGqSRWQSvA9PsZNBOXVvlaPHj3p-ZRTlny3nU5JbDOzAlz55OttF2KMNpvpwZScMEZn7VP5kV9J3ppMMrKzF1v6ziwOVzsRIPkn7cVqRRXTpuX4SbvJ-H0I
 
-6. visualization
+6. Provide visualization
 
 Here are some ways to viz data in spreadsheets in diagramatic (and even animated) ways!  The Excel data-to-diagram capabilities are apparently all supported in Google Spreadsheets and some additional capabilities are also cool!
 
